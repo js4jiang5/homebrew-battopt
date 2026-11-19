@@ -1,8 +1,8 @@
 #require_relative "../lib/github_private_strategy"
 
 cask "battopt" do
-  version "1.2.12"
-  sha256 "1d706e5c7d25328e64d31c3cddabaf61d1de915cc80c685358a7d46f770cddee"
+  version "2.0.0"
+  sha256 "8842bfb6fb425b88c649721e0ef4a530202814f596cb04569983d4a5aaf56efa"
 
   url "https://github.com/js4jiang5/BattOpt/releases/download/v#{version}/BattOpt_v#{version}.dmg"
 
